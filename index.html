@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlowFaith - Kaos Rohani Modern & Inspiratif</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .shopee-color {
+            background-color: #ee4d2d;
+        }
+        .shopee-text {
+            color: #ee4d2d;
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+        /* Custom Swiper Styles */
+        .swiper-pagination-bullet-active {
+            background: #ee4d2d !important;
+        }
+        .hero-slide {
+            height: 100vh;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+        .hero-slide::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0,0,0,0.5);
+        }
+        .hero-content {
+            position: relative;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tighter shopee-text">
+                GLOW<span class="text-gray-900">FAITH</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-orange-600 transition">Beranda</a>
+                <a href="#koleksi" class="hover:text-orange-600 transition">Koleksi</a>
+                <a href="#testimoni" class="hover:text-orange-600 transition">Testimoni</a>
+            </div>
+            <a href="https://shopee.co.id" target="_blank" class="shopee-color text-white px-6 py-2 rounded-full font-semibold hover:bg-orange-700 transition flex items-center text-sm md:text-base">
+                <i class="fa-solid fa-bag-shopping mr-2"></i> Shopee
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Slider -->
+    <div class="swiper heroSwiper" id="home">
+        <div class="swiper-wrapper">
+            <!-- Slide 1 -->
+            <div class="swiper-slide hero-slide" style="background-image: url('https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');">
+                <div class="hero-content max-w-3xl px-6">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6">Kenakan Imanmu dengan Percaya Diri</h1>
+                    <p class="text-lg md:text-xl mb-8 opacity-90">Koleksi kaos rohani eksklusif dengan desain minimalis dan pesan yang menguatkan jiwa.</p>
+                    <div class="flex flex-col md:flex-row gap-4 justify-center">
+                        <a href="#koleksi" class="bg-white text-gray-900 px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition">Lihat Katalog</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="swiper-slide hero-slide" style="background-image: url('https://images.unsplash.com/photo-1554568218-0f1715e72254?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');">
+                <div class="hero-content max-w-3xl px-6">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6">Kualitas Premium Setiap Hari</h1>
+                    <p class="text-lg md:text-xl mb-8 opacity-90">Bahan Cotton Combed 30s kualitas distro yang adem dan awet digunakan.</p>
+                    <div class="flex flex-col md:flex-row gap-4 justify-center">
+                        <a href="https://shopee.co.id" target="_blank" class="shopee-color text-white px-8 py-3 rounded-lg font-bold hover:bg-orange-700 transition">Cek Promo Shopee</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="swiper-slide hero-slide" style="background-image: url('https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');">
+                <div class="hero-content max-w-3xl px-6">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6">Hadiah Sempurna Untuk Orang Terkasih</h1>
+                    <p class="text-lg md:text-xl mb-8 opacity-90">Berikan semangat melalui kaos dengan pesan-pesan inspiratif.</p>
+                    <div class="flex flex-col md:flex-row gap-4 justify-center">
+                        <a href="#koleksi" class="bg-white text-gray-900 px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition">Pilih Sekarang</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-next text-white hidden md:flex"></div>
+        <div class="swiper-button-prev text-white hidden md:flex"></div>
+    </div>
+
+    <!-- Keunggulan -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                <div class="p-4">
+                    <div class="w-16 h-16 shopee-color/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa-solid fa-star shopee-text text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Bahan Premium</h3>
+                    <p class="text-gray-600 italic">Cotton Combed 30s yang lembut dan menyerap keringat.</p>
+                </div>
+                <div class="p-4">
+                    <div class="w-16 h-16 shopee-color/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa-solid fa-heart shopee-text text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Sablon Awet</h3>
+                    <p class="text-gray-600 italic">Menggunakan teknik sablon modern yang tidak mudah retak.</p>
+                </div>
+                <div class="p-4">
+                    <div class="w-16 h-16 shopee-color/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa-solid fa-truck-fast shopee-text text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Garansi Shopee</h3>
+                    <p class="text-gray-600 italic">Keamanan transaksi terjamin dengan sistem Shopee.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Koleksi Produk -->
+    <section id="koleksi" class="py-20 bg-gray-50 text-center">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold mb-2 text-gray-900">Koleksi Terlaris</h2>
+            <p class="text-gray-500 mb-12">Pilihan favorit para pelanggan setia GlowFaith</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-left">
+                <!-- Product 1 -->
+                <div class="bg-white rounded-2xl shadow-sm overflow-hidden card-hover">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80" alt="Kaos Grace" class="w-full h-64 object-cover">
+                        <span class="absolute top-4 left-4 bg-orange-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase">Best Seller</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold mb-2">"Amazing Grace" Tee</h3>
+                        <p class="text-orange-600 font-bold mb-4 text-xl">Rp 125.000</p>
+                        <a href="https://shopee.co.id" class="block text-center border-2 border-orange-500 text-orange-500 py-2 rounded-lg font-semibold hover:bg-orange-500 hover:text-white transition">Beli di Shopee</a>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="bg-white rounded-2xl shadow-sm overflow-hidden card-hover">
+                    <img src="https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=600&q=80" alt="Kaos Faith" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold mb-2">"Faith Over Fear" Tee</h3>
+                        <p class="text-orange-600 font-bold mb-4 text-xl">Rp 125.000</p>
+                        <a href="https://shopee.co.id" class="block text-center border-2 border-orange-500 text-orange-500 py-2 rounded-lg font-semibold hover:bg-orange-500 hover:text-white transition">Beli di Shopee</a>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="bg-white rounded-2xl shadow-sm overflow-hidden card-hover">
+                    <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=600&q=80" alt="Kaos Blessed" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold mb-2">"Blessed Beyond Measure"</h3>
+                        <p class="text-orange-600 font-bold mb-4 text-xl">Rp 135.000</p>
+                        <a href="https://shopee.co.id" class="block text-center border-2 border-orange-500 text-orange-500 py-2 rounded-lg font-semibold hover:bg-orange-500 hover:text-white transition">Beli di Shopee</a>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="bg-white rounded-2xl shadow-sm overflow-hidden card-hover">
+                    <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=600&q=80" alt="Kaos Cross" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold mb-2">"Modern Cross" Minimalist</h3>
+                        <p class="text-orange-600 font-bold mb-4 text-xl">Rp 120.000</p>
+                        <a href="https://shopee.co.id" class="block text-center border-2 border-orange-500 text-orange-500 py-2 rounded-lg font-semibold hover:bg-orange-500 hover:text-white transition">Beli di Shopee</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoni Slider Section -->
+    <section id="testimoni" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-gray-900">Apa Kata Mereka?</h2>
+                <p class="text-gray-500">Ulasan nyata dari pelanggan yang sudah memberkati melalui pakaian.</p>
+            </div>
+
+            <div class="swiper testimonialSwiper pb-12">
+                <div class="swiper-wrapper">
+                    <!-- Testi 1 -->
+                    <div class="swiper-slide p-4">
+                        <div class="bg-gray-50 p-8 rounded-3xl border border-gray-100 h-full">
+                            <div class="flex text-yellow-400 mb-4">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-gray-700 italic mb-6">"Bahannya beneran adem banget! Sudah dicuci berkali-kali tapi sablonannya masih bagus. Pasti order lagi desain yang lain."</p>
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center font-bold text-orange-600 mr-4">AD</div>
+                                <div>
+                                    <h4 class="font-bold">Andi Dharmawan</h4>
+                                    <p class="text-sm text-gray-500">Jakarta</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testi 2 -->
+                    <div class="swiper-slide p-4">
+                        <div class="bg-gray-50 p-8 rounded-3xl border border-gray-100 h-full">
+                            <div class="flex text-yellow-400 mb-4">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-gray-700 italic mb-6">"Sangat suka dengan desainnya yang minimalis tapi pesannya dalam. Buat kado ke teman gereja juga sangat cocok!"</p>
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center font-bold text-orange-600 mr-4">ME</div>
+                                <div>
+                                    <h4 class="font-bold">Maria Elena</h4>
+                                    <p class="text-sm text-gray-500">Surabaya</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testi 3 -->
+                    <div class="swiper-slide p-4">
+                        <div class="bg-gray-50 p-8 rounded-3xl border border-gray-100 h-full">
+                            <div class="flex text-yellow-400 mb-4">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-gray-700 italic mb-6">"Proses di Shopee cepet banget, pengiriman sat set. Packingnya juga rapi, sangat profesional. Terima kasih GlowFaith!"</p>
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center font-bold text-orange-600 mr-4">BK</div>
+                                <div>
+                                    <h4 class="font-bold">Budi Kusuma</h4>
+                                    <p class="text-sm text-gray-500">Medan</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-20 shopee-color text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-5xl font-bold mb-6">Dapatkan Promo Eksklusif Sekarang!</h2>
+            <p class="text-xl mb-10 opacity-90 italic">Gunakan voucher diskon 20% khusus pengguna baru di Shopee.</p>
+            <a href="https://shopee.co.id" target="_blank" class="bg-white text-orange-600 px-10 py-4 rounded-full text-xl font-bold shadow-xl hover:bg-gray-100 transition inline-flex items-center transform hover:scale-105">
+                <i class="fa-solid fa-cart-shopping mr-3"></i> Belanja di Shopee
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left">
+            <div>
+                <h4 class="text-xl font-bold mb-4">GLOWFAITH</h4>
+                <p class="text-gray-400">Menyebarkan kabar baik melalui fashion yang berkualitas dan modern.</p>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-4">Hubungi Kami</h4>
+                <p class="text-gray-400 mb-2"><i class="fa-brands fa-whatsapp mr-2 text-green-500"></i> +62 812 3456 7890</p>
+                <p class="text-gray-400"><i class="fa-brands fa-instagram mr-2 text-pink-500"></i> @glowfaith.id</p>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-4">Metode Pembayaran</h4>
+                <div class="flex justify-center md:justify-start space-x-6 text-2xl text-gray-400">
+                    <i class="fa-solid fa-credit-card" title="Kartu Kredit"></i>
+                    <i class="fa-solid fa-money-bill-transfer" title="Transfer Bank"></i>
+                    <i class="fa-solid fa-wallet" title="E-Wallet"></i>
+                </div>
+            </div>
+        </div>
+        <div class="container mx-auto px-6 mt-12 pt-8 border-t border-gray-800 text-center text-gray-500 text-sm">
+            &copy; 2024 GlowFaith Official Store. Desain dengan ❤️ untuk memberkati.
+        </div>
+    </footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        // Hero Slider Init
+        const heroSwiper = new Swiper(".heroSwiper", {
+            loop: true,
+            autoplay: {
+                delay: 4000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+        });
+
+        // Testimonial Slider Init
+        const testimonialSwiper = new Swiper(".testimonialSwiper", {
+            slidesPerView: 1,
+            spaceBetween: 20,
+            loop: true,
+            autoplay: {
+                delay: 3000,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            breakpoints: {
+                640: {
+                    slidesPerView: 1,
+                },
+                768: {
+                    slidesPerView: 2,
+                },
+                1024: {
+                    slidesPerView: 3,
+                },
+            },
+        });
+    </script>
+</body>
+</html>
